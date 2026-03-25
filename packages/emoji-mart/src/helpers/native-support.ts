@@ -23,11 +23,13 @@ function latestVersion() {
 }
 
 function noCountryFlags() {
-  if (isSupported('🇨🇦')) {
-    return false
-  }
+  // if (isSupported('🇨🇦')) {
+  //   return false
+  // }
 
-  return true
+  // return true
+  // We force the font to be used for emojis session-desktop, so we do support emoji flags
+  return false
 }
 
 function isSupported(emoji) {
